@@ -1,42 +1,65 @@
 body {
 	margin: 0;
 	padding: 0;
-	display: flex;
-	flex-direction: column;
 	height: 100vh;
 }
 
-#navbar {
+#floating-btns {
+	position: fixed;
 	display: flex;
 	flex-direction: row;
-	gap: 2vh;
-	align-items: center;
+	gap: 1vw;
+	right: 1vw;
+	top: 1vw;
+}
+
+#sections-list {
+	position: fixed;
+	left: 5vw;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 13vw;
+	padding: 1vw;
+	display: flex;
+	flex-direction: column;
 	justify-content: center;
-	margin: 0 4vh;
-	padding: 2vh;
-	height: 4vh;
-	border-bottom: 2px solid #333;
-}
 
-#home-btn {
-}
+	a {
+		color: black;
+		text-decoration: none;
+		font-weight: normal;
 
-#separator {
-	width: 100vw;
+		&.active {
+			font-weight: bold;
+		}
+	}
 }
 
 #scroll-content {
+	height: 100%;
+	padding: 0 0 0 10vw;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	justify-content: center;
+	justify-content: flex-start;
 	overflow-y: scroll;
 }
+.scroll-section:last-child {
+	min-height: 50vh;
+}
 
-#contact-box {
+#info-section {
+	min-height: 90vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#contact-me {
 	display: flex;
 	flex-direction: row;
-	margin: 2vh;
+	margin: 6vh 2vh;
 	padding: 2vh;
 	gap: 4vh;
 	justify-content: center;
