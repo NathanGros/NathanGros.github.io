@@ -10,50 +10,66 @@
 
 <body>
 	<div id="floating-btns">
-		<select name="lang-select" id="lang-select">
+		<select class="btn" name="lang-select" id="lang-select">
 			<option value="lang-eng">EN</option>
 			<option value="lang-french">FR</option>
 		</select>
-		<button type="button" id="theme-btn">theme</button>
+		<button class="btn" type="button" id="theme-btn">theme</button>
 	</div>
 
 	<nav id="sections-list"></nav>
 
 	<div id="scroll-content">
-		<div class="scroll-section" id="info-section">
-			<h1>Hi, I'm Nathan Gros</h1>
+		<div class="scroll-section" id="info-section" data-title="Who am I ?">
+			<div class="basic-vert-flex">
+				<h1>Hi, I'm Nathan Gros</h1>
+				<p>Computer science engineer-student at Polytech Nice Sophia</p>
+			</div>
+			<a class="btn" href="assets/resume_nathan-gros.pdf" target="_blank" download>Download my resume</a>
+			<div class="icon-horiz-flex">
+				<img class="icon-small" src="assets/location.png" alt="">
+				<p>Biot, France</p>
+			</div>
+			<div class="basic-horiz-flex">
+				<p>+33 7 86 75 90 80</p>
+				<p>nathan.gros6@gmail.com</p>
+			</div>
+			<div class="basic-horiz-flex">
+				<a href="https://github.com/NathanGros" target="_blank">
+					<img class="icon" src="assets/github.png" alt="GitHub">
+				</a>
+				<a href="https://linkedin.com/in/nathan-gros/" target="_blank">
+					<img class="icon" src="assets/linkedin.png" alt="LinkedIn">
+				</a>
+			</div>
+		</div>
+
+		<div class="scroll-section" id="filler" data-title="Filler">
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
+			<p>Work In Progress</p>
 			<p>Work In Progress</p>
 		</div>
 
-		<div class="scroll-section" id="filler">
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-			<p>Work In Progress</p>
-		</div>
-
-		<div class="scroll-section" id="contact-me">
-			<a class="btn-link" href="tel:+33786759080" target="_blank">+33 7 86 75 90 80</a>
-			<a class="btn-link" href="mailto:nathan.gros6@gmail.com" target="_blank">nathan.gros6@gmail.com</a>
-			<a class="btn-link" href="https://github.com/NathanGros" target="_blank">Mon Github</a>
-			<a class="btn-link" href="https://linkedin.com/in/nathan-gros/" target="_blank">Mon Linkedin</a>
+		<div class="scroll-section" id="project-1" data-title="Project 1">
+			<h1>Project 1</h1>
 		</div>
 	</div>
 </body>

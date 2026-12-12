@@ -7,7 +7,7 @@ const links = {};
 sections.forEach((section) => {
 	const link = document.createElement("a");
 	link.href = "#" + section.id;
-	link.textContent = section.dataset.title || section.id;
+	link.textContent = section.dataset.title;
 	link.addEventListener("click", (e) => {
 		e.preventDefault();
 		section.scrollIntoView({ behavior: "smooth" });
